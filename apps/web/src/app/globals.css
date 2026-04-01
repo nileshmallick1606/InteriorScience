@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+
+  /* Minimum touch target for WCAG 2.1 AA (48x48dp) */
+  button,
+  a,
+  input[type='checkbox'],
+  input[type='radio'] {
+    min-height: 48px;
+    min-width: 48px;
+  }
+}
